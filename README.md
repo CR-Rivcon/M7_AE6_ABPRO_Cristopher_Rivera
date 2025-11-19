@@ -2,7 +2,7 @@
 
 Sistema de administración de voluntarios y eventos comunitarios desarrollado con Django, con interfaz cyberpunk dark en tonos verde lima.
 
-![Screenshot del Sistema]([screenshot.png](https://github.com/CR-Rivcon/M7_AE6_ABPRO_Cristopher_Rivera/blob/main/static/images/SistemaVol.png))
+![Screenshot del Sistema](static/images/SistemaVol.png)
 
 ## 📋 Características
 
